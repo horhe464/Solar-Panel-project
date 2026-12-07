@@ -1,0 +1,11 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "solar-panel-project"
+version = "0.2.0"
+
+[tool.setuptools]
+py-modules = ["zone_name"]
+packages = ["scoring", "transform_data", "pipeline"]

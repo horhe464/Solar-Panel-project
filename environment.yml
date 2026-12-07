@@ -1,0 +1,24 @@
+name: solar
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - ipykernel
+  - pandas
+  - geopandas
+  - matplotlib
+  - rasterio
+  - pyogrio
+  - xarray
+  - xarray-spatial
+  - rioxarray
+  - pyrosm
+  - openpyxl
+  - scipy
+  - pillow
+  - folium
+  - plotly
+  - pip
+  - pip:
+      - streamlit
+      - streamlit-folium
